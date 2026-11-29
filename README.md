@@ -4,42 +4,42 @@
 与上一次快照对比算出日增 star，输出 Top 30 榜单并自动提交回本仓库。
 榜单里的仓库简介统一翻译成中文，不用再对着英文猜。
 
-## 最新一期 · 2026-11-28
+## 最新一期 · 2026-11-29
 
 | # | 仓库 | 今日 | 总星 | 语言 | 简介 |
 |---:|------|-----:|-----:|------|------|
-| 1 | [stablyai/orca](https://github.com/stablyai/orca) | **+1,628** | 142.9k | TypeScript | Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远… |
-| 2 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | **+1,358** | 26.5k | Python | 用于错误搜寻和外部红队工作的 Claude Code 技能包 - 85 项技能、16 个斜线命令、涵盖 24 个核心漏洞类别的… |
-| 3 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | **+1,199** | 23.9k | Go | 积极维护ARTEX：AI自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3… |
-| 4 | [morluto/rea](https://github.com/morluto/rea) | **+1,160** | 481.4k | TypeScript | 使用代理对任何内容进行逆向工程，从应用程序行为到本机二进制文件。 |
-| 5 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | **+1,027** | 82.4k | TypeScript | 从任何计算机或手机控制 Claude Code、Codex 等的最佳方式 |
-| 6 | *[nexu-io/opengame](https://github.com/nexu-io/opengame) | **+952** | 2.5k | TypeScript | 超级游戏代理 — 适用于 AI 代理的 Unity 和 Unreal，可重新混合 100 多个病毒式游戏。将 20 多个编码代… |
-| 7 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | **+817** | 89.4k | JavaScript | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Ki… |
-| 8 | *[Reukix/Reloc](https://github.com/Reukix/Reloc) | **+816** | 1.9k | Swift | 通过本地环回的 iOS 配件级位置模拟器 (iAP2 / MFi-v3 / NMEA) |
-| 9 | *[Pixel679-cmyk/windows-titlebar-blur-customizer](https://github.com/Pixel679-cmyk/windows-titlebar-blur-customizer) | **+799** | 1.5k | C++ | 使用 Aero、Acrylic、Mica 和高级 DWM 模糊效果自定义 Windows 10 和 11 标题栏效果。 |
-| 10 | [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) | **+777** | 6.9k | JavaScript | GTA VI 可以在 PC 上运行吗？社区重新编译和模拟工作的实时跟踪器，每天更新。 |
-| 11 | [obra/superpowers](https://github.com/obra/superpowers) | **+768** | 328.5k | Shell | 有效的代理技能框架和软件开发方法。 |
-| 12 | *[xerj-org/xerj](https://github.com/xerj-org/xerj) | **+696** | 22.4k | Rust | 用于机器人和代理的 AI 搜索引擎和 MCP 服务器。一种 Rust 二进制索引代码、文档、日志、JSONL/CSV 和 PD… |
-| 13 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | **+665** | 211.9k | TypeScript | 知识基础设施让您的座席变得更加聪明。通过一个 API 搜索、抓取和访问 550 多个数据提供商。 |
-| 14 | *[mattpocock/skills](https://github.com/mattpocock/skills) | **~+650** | 334.4k | Shell | 真正工程师的技能。直接来自我的 .agents 目录。 |
-| 15 | *[peak85-sketch/stardew-valley-mod-manager](https://github.com/peak85-sketch/stardew-valley-mod-manager) | **+643** | 1.2k | C# | 适用于 Windows 的免费开源 Stardew Valley Mod 管理器，具有 SMAPI 支持、Mod 更新和自定义… |
-| 16 | *[umbradev315/ffmpeg-video-audio-converter](https://github.com/umbradev315/ffmpeg-video-audio-converter) | **+641** | 1.2k | Kotlin | 适用于 Windows 的免费开源 FFmpeg GUI，用于转换视频和音频、批处理媒体和分析质量。 |
-| 17 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | **+626** | 2.4k | Assembly | Qwen3-0.6B 推理 (12 KB)、裸机可启动操作系统 (22 KB) 以及带有实时盲文 TUI (32 KB) 的从… |
-| 18 | *[ZigZagBoi1/ScarlettPort](https://github.com/ZigZagBoi1/ScarlettPort) | **+609** | 1.4k | Rust | Xbox Series X\|S 游戏的本机 PC 端口层：游戏的 x64 代码在您的 CPU 上运行，其 RDNA2 GPU… |
-| 19 | [jub0t/Concat](https://github.com/jub0t/Concat) | **+607** | 22.6k | Rust | 开源 CapCut 替代方案。 |
-| 20 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | **+577** | 33.5k | Dart | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
-| 21 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | **+576** | 91.7k | TypeScript | 开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Studio 应用程序创建和… |
-| 22 | *[Basil0879/steam-game-idler](https://github.com/Basil0879/steam-game-idler) | **+543** | 1.2k | TypeScript | 免费的 Steam 空闲程序，用于 Windows 上的集换式卡牌耕种、成就管理、游戏时间增加和多帐户自动化。 |
-| 23 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | **+539** | 44.9k | Rust | 制作任何东西：了解任何软件的工作原理，并制作自己的软件。 |
-| 24 | *[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | **+512** | 155.3k | Python | 一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。 |
-| 25 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | **+495** | 76.5k | Python | AI 代理技能可研究 Reddit、X、YouTube、HN、Polymarket 和网络上的任何主题，然后综合得出有根据的摘要 |
-| 26 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | **+495** | 17.7k | Python | AutoClip｜The open-source OpusClip alternative — local-first AI… |
-| 27 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | **+490** | 118.2k | Rust | 编码代理的设计词汇。更加优雅和大胆地进行引导，通过批评和审计进行审查，在人工智能发布之前抓住它。 |
-| 28 | *[mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) | **+475** | 8.9k | JavaScript | 适用于团队及其代理的人工智能原生引擎。多线束、多代理、自托管。 |
-| 29 | [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) | **+466** | 62.9k | C++ | 自动将 PS5 可执行文件移植到 Linux 和 Windows 的工具 |
-| 30 | *[tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | **+460** | 59.4k | TypeScript | 每月 101 亿个代币。 87 个免费的法学硕士提供商。 1,313 个免费模型端点。所有这些都位于一个 /v1 端点以及任何… |
+| 1 | *[trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | **+3,098** | 7.5k | Rust | Victory（Xbox 系列兼容层）针对 NVIDIA RTX 卡进行了调整：Series X 分辨率为 2560x1440… |
+| 2 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | **+1,161** | 27.6k | Python | 用于错误搜寻和外部红队工作的 Claude Code 技能包 - 85 项技能、16 个斜线命令、涵盖 24 个核心漏洞类别的… |
+| 3 | [stablyai/orca](https://github.com/stablyai/orca) | **+1,157** | 144.1k | TypeScript | Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远… |
+| 4 | [morluto/rea](https://github.com/morluto/rea) | **+1,066** | 482.5k | TypeScript | 使用代理对任何内容进行逆向工程，从应用程序行为到本机二进制文件。 |
+| 5 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | **+1,053** | 24.9k | Go | 积极维护ARTEX：AI自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3… |
+| 6 | [Reukix/Reloc](https://github.com/Reukix/Reloc) | **+940** | 2.8k | Swift | 通过本地环回的 iOS 配件级位置模拟器 (iAP2 / MFi-v3 / NMEA) |
+| 7 | *[Leaf82770/windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer) | **+903** | 1.8k | C# | 免费的 Windows 11 桌面应用程序，用于为 Win32 应用程序自定义云母、亚克力和系统背景效果。 |
+| 8 | *[quartzdev666/windows-pdf-editor](https://github.com/quartzdev666/windows-pdf-editor) | **+872** | 1.8k | Python | 免费的开源 Windows PDF 编辑器，可通过可视化界面合并、拆分、旋转、裁剪、重新排序和组织 PDF 页面。 |
+| 9 | *[pithings/unkernel](https://github.com/pithings/unkernel) | **~+851** | 3.7k | TypeScript | 一个真正的 Linux 内核，编译为 WebAssembly。它在不到一秒的时间内启动到 shell。 |
+| 10 | *[Codelab781/windows-clipboard-sync-manager](https://github.com/Codelab781/windows-clipboard-sync-manager) | **+831** | 1.7k | C# | 适用于 Windows 的免费开源剪贴板管理器，具有跨设备同步、剪贴板历史记录以及文本、图像和文件共享功能。 |
+| 11 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | **+824** | 3.2k | Assembly | Qwen3-0.6B 推理 (12 KB)、裸机可启动操作系统 (22 KB) 以及带有实时盲文 TUI (32 KB) 的从… |
+| 12 | [obra/superpowers](https://github.com/obra/superpowers) | **+777** | 329.3k | Shell | 有效的代理技能框架和软件开发方法。 |
+| 13 | *[DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | **+757** | 1.9k | JavaScript | 100x 是前 Cursor 工程师的一项技能，可将提示转换为经过正式验证、可用于生产的代码 |
+| 14 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | **+756** | 83.2k | TypeScript | 从任何计算机或手机控制 Claude Code、Codex 等的最佳方式 |
+| 15 | *[hollow-445/windows-keyboard-manager](https://github.com/hollow-445/windows-keyboard-manager) | **+753** | 1.7k | Haskell | 适用于 Windows 的免费开源键盘重新映射软件，具有自定义布局、可编程按键、图层和点击保持操作。 |
+| 16 | *[Quill400/windows-image-viewer](https://github.com/Quill400/windows-image-viewer) | **+718** | 1.6k | C++ | 快速、免费的 Windows 图像查看器，具有照片浏览、编辑、文件夹管理和可选视频播放功能。 |
+| 17 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | **+659** | 90.1k | JavaScript | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Ki… |
+| 18 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | **+632** | 34.2k | Dart | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
+| 19 | *[riveran0226/windows-explorer-blur-mica](https://github.com/riveran0226/windows-explorer-blur-mica) | **+630** | 1.6k | C++ | 免费的 Windows 10 和 11 资源管理器自定义工具，用于亚克力、云母、透明度和背景模糊效果。 |
+| 20 | *[mist-8659/windows-mouse-keyboard-sharing-kvm](https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm) | **+629** | 1.6k | C++ | 免费的开源 KVM 软件，可在多台 Windows、macOS 和 Linux 计算机上共享一个键盘和鼠标。 |
+| 21 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | **+621** | 212.5k | TypeScript | 知识基础设施让您的座席变得更加聪明。通过一个 API 搜索、抓取和访问 550 多个数据提供商。 |
+| 22 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | **+618** | 3.1k | TypeScript | 超级游戏代理 — 适用于 AI 代理的 Unity 和 Unreal，可重新混合 100 多个病毒式游戏。将 20 多个编码代… |
+| 23 | *[XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | **~+616** | 20.7k | Python | The only downloader you need. 下载器的集大成者。 |
+| 24 | *[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | **+585** | 1.5k | Python | f*ck_data_brokers.py 是一个免费的开源 Python 脚本，它代表您向数据代理发送选择退出和删除请求。 |
+| 25 | *[VUILabsAI/Luna-Translator](https://github.com/VUILabsAI/Luna-Translator) | **~+574** | 1.9k | TypeScript | 自托管实时语音到语音翻译，带有实时字幕和翻译音频。 Web 社区版和 VUI Labs v3 API 的 Go 快速入门。 |
+| 26 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | **+556** | 92.2k | TypeScript | 开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Studio 应用程序创建和… |
+| 27 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | **+504** | 77.0k | Python | AI 代理技能可研究 Reddit、X、YouTube、HN、Polymarket 和网络上的任何主题，然后综合得出有根据的摘要 |
+| 28 | *[flint63-code/gitdesk-windows](https://github.com/flint63-code/gitdesk-windows) | **+500** | 1.4k | C# | 适用于 Windows 的免费开源 Git GUI 客户端，具有可视化提交历史记录、分支管理、SSH、Git LFS 等。 |
+| 29 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | **+479** | 45.3k | Rust | 制作任何东西：了解任何软件的工作原理，并制作自己的软件。 |
+| 30 | *[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | **+459** | 120.0k | Python | VoiceStudio 是 ElevenLabs 的开源、完全本地化替代方案 — 提供 646 种语言的语音克隆、语音设计、视… |
 
-完整报告（含增速榜与数据说明）：[`reports/2026-11-28.md`](reports/2026-11-28.md)
+完整报告（含增速榜与数据说明）：[`reports/2026-11-29.md`](reports/2026-11-29.md)
 
 ---
 
