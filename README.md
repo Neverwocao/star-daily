@@ -4,42 +4,42 @@
 与上一次快照对比算出日增 star，输出 Top 30 榜单并自动提交回本仓库。
 榜单里的仓库简介统一翻译成中文，不用再对着英文猜。
 
-## 最新一期 · 2026-11-29
+## 最新一期 · 2026-11-30
 
 | # | 仓库 | 今日 | 总星 | 语言 | 简介 |
 |---:|------|-----:|-----:|------|------|
-| 1 | *[trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | **+3,098** | 7.5k | Rust | Victory（Xbox 系列兼容层）针对 NVIDIA RTX 卡进行了调整：Series X 分辨率为 2560x1440… |
-| 2 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | **+1,161** | 27.6k | Python | 用于错误搜寻和外部红队工作的 Claude Code 技能包 - 85 项技能、16 个斜线命令、涵盖 24 个核心漏洞类别的… |
-| 3 | [stablyai/orca](https://github.com/stablyai/orca) | **+1,157** | 144.1k | TypeScript | Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远… |
-| 4 | [morluto/rea](https://github.com/morluto/rea) | **+1,066** | 482.5k | TypeScript | 使用代理对任何内容进行逆向工程，从应用程序行为到本机二进制文件。 |
-| 5 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | **+1,053** | 24.9k | Go | 积极维护ARTEX：AI自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3… |
-| 6 | [Reukix/Reloc](https://github.com/Reukix/Reloc) | **+940** | 2.8k | Swift | 通过本地环回的 iOS 配件级位置模拟器 (iAP2 / MFi-v3 / NMEA) |
-| 7 | *[Leaf82770/windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer) | **+903** | 1.8k | C# | 免费的 Windows 11 桌面应用程序，用于为 Win32 应用程序自定义云母、亚克力和系统背景效果。 |
-| 8 | *[quartzdev666/windows-pdf-editor](https://github.com/quartzdev666/windows-pdf-editor) | **+872** | 1.8k | Python | 免费的开源 Windows PDF 编辑器，可通过可视化界面合并、拆分、旋转、裁剪、重新排序和组织 PDF 页面。 |
-| 9 | *[pithings/unkernel](https://github.com/pithings/unkernel) | **~+851** | 3.7k | TypeScript | 一个真正的 Linux 内核，编译为 WebAssembly。它在不到一秒的时间内启动到 shell。 |
-| 10 | *[Codelab781/windows-clipboard-sync-manager](https://github.com/Codelab781/windows-clipboard-sync-manager) | **+831** | 1.7k | C# | 适用于 Windows 的免费开源剪贴板管理器，具有跨设备同步、剪贴板历史记录以及文本、图像和文件共享功能。 |
-| 11 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | **+824** | 3.2k | Assembly | Qwen3-0.6B 推理 (12 KB)、裸机可启动操作系统 (22 KB) 以及带有实时盲文 TUI (32 KB) 的从… |
-| 12 | [obra/superpowers](https://github.com/obra/superpowers) | **+777** | 329.3k | Shell | 有效的代理技能框架和软件开发方法。 |
-| 13 | *[DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | **+757** | 1.9k | JavaScript | 100x 是前 Cursor 工程师的一项技能，可将提示转换为经过正式验证、可用于生产的代码 |
-| 14 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | **+756** | 83.2k | TypeScript | 从任何计算机或手机控制 Claude Code、Codex 等的最佳方式 |
-| 15 | *[hollow-445/windows-keyboard-manager](https://github.com/hollow-445/windows-keyboard-manager) | **+753** | 1.7k | Haskell | 适用于 Windows 的免费开源键盘重新映射软件，具有自定义布局、可编程按键、图层和点击保持操作。 |
-| 16 | *[Quill400/windows-image-viewer](https://github.com/Quill400/windows-image-viewer) | **+718** | 1.6k | C++ | 快速、免费的 Windows 图像查看器，具有照片浏览、编辑、文件夹管理和可选视频播放功能。 |
-| 17 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | **+659** | 90.1k | JavaScript | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Ki… |
-| 18 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | **+632** | 34.2k | Dart | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
-| 19 | *[riveran0226/windows-explorer-blur-mica](https://github.com/riveran0226/windows-explorer-blur-mica) | **+630** | 1.6k | C++ | 免费的 Windows 10 和 11 资源管理器自定义工具，用于亚克力、云母、透明度和背景模糊效果。 |
-| 20 | *[mist-8659/windows-mouse-keyboard-sharing-kvm](https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm) | **+629** | 1.6k | C++ | 免费的开源 KVM 软件，可在多台 Windows、macOS 和 Linux 计算机上共享一个键盘和鼠标。 |
-| 21 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | **+621** | 212.5k | TypeScript | 知识基础设施让您的座席变得更加聪明。通过一个 API 搜索、抓取和访问 550 多个数据提供商。 |
-| 22 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | **+618** | 3.1k | TypeScript | 超级游戏代理 — 适用于 AI 代理的 Unity 和 Unreal，可重新混合 100 多个病毒式游戏。将 20 多个编码代… |
-| 23 | *[XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | **~+616** | 20.7k | Python | The only downloader you need. 下载器的集大成者。 |
-| 24 | *[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | **+585** | 1.5k | Python | f*ck_data_brokers.py 是一个免费的开源 Python 脚本，它代表您向数据代理发送选择退出和删除请求。 |
-| 25 | *[VUILabsAI/Luna-Translator](https://github.com/VUILabsAI/Luna-Translator) | **~+574** | 1.9k | TypeScript | 自托管实时语音到语音翻译，带有实时字幕和翻译音频。 Web 社区版和 VUI Labs v3 API 的 Go 快速入门。 |
-| 26 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | **+556** | 92.2k | TypeScript | 开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Studio 应用程序创建和… |
-| 27 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | **+504** | 77.0k | Python | AI 代理技能可研究 Reddit、X、YouTube、HN、Polymarket 和网络上的任何主题，然后综合得出有根据的摘要 |
-| 28 | *[flint63-code/gitdesk-windows](https://github.com/flint63-code/gitdesk-windows) | **+500** | 1.4k | C# | 适用于 Windows 的免费开源 Git GUI 客户端，具有可视化提交历史记录、分支管理、SSH、Git LFS 等。 |
-| 29 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | **+479** | 45.3k | Rust | 制作任何东西：了解任何软件的工作原理，并制作自己的软件。 |
-| 30 | *[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | **+459** | 120.0k | Python | VoiceStudio 是 ElevenLabs 的开源、完全本地化替代方案 — 提供 646 种语言的语音克隆、语音设计、视… |
+| 1 | [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | **+2,420** | 9.9k | Rust | Victory（Xbox 系列兼容层）针对 NVIDIA RTX 卡进行了调整：Series X 分辨率为 2560x1440… |
+| 2 | [stablyai/orca](https://github.com/stablyai/orca) | **+1,950** | 146.0k | TypeScript | Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远… |
+| 3 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | **+1,471** | 29.1k | Python | 用于错误搜寻和外部红队工作的 Claude Code 技能包 - 85 项技能、16 个斜线命令、涵盖 24 个核心漏洞类别的… |
+| 4 | [morluto/rea](https://github.com/morluto/rea) | **+1,349** | 483.8k | TypeScript | 使用代理对任何内容进行逆向工程，从应用程序行为到本机二进制文件。 |
+| 5 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | **+1,207** | 26.1k | Go | 积极维护ARTEX：AI自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3… |
+| 6 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | **+1,147** | 84.3k | TypeScript | 从任何计算机或手机控制 Claude Code、Codex 等的最佳方式 |
+| 7 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | **+998** | 2.5k | Python | f*ck_data_brokers.py 是一个免费的开源 Python 脚本，它代表您向数据代理发送选择退出和删除请求。 |
+| 8 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | **+909** | 91.0k | JavaScript | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Ki… |
+| 9 | *[NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) | **~+896** | 17.9k | Python | Auto Ontology 是一个 Python 框架，用于在数据上构建语义、基于图形的推理层。它为法学硕士和代理工作流程提供… |
+| 10 | [Reukix/Reloc](https://github.com/Reukix/Reloc) | **+838** | 3.7k | Swift | iOS配件级定位模拟器(iAP2 / MFi-v3 / NMEA) |
+| 11 | *[oatraven/pro-tools-audio-x64](https://github.com/oatraven/pro-tools-audio-x64) | **+788** | 788 | Python | Pro Tools — 独立的 Windows 10/11 (x64) 便携式工作区、配置文件和安装包 (v2.8.6)。 |
+| 12 | *[AttilaHuff/roblox-executor-x64](https://github.com/AttilaHuff/roblox-executor-x64) | **+774** | 774 | Lua | Roblox — Luau 脚本中心、自动农场配置、ESP 视觉模块和 Windows 10/11 (v3.6.2) 的传送配… |
+| 13 | [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | **+765** | 21.4k | Python | The only downloader you need. 下载器的集大成者。 |
+| 14 | *[syscall879/nsp-box-emulator-x64](https://github.com/syscall879/nsp-box-emulator-x64) | **+764** | 764 | Python | NSP Box — 独立的 Windows 10/11 (x64) 便携式工作区、配置文件和安装包 (v2.3.1)。 |
+| 15 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | **+756** | 77.7k | Python | AI 代理技能可研究 Reddit、X、YouTube、HN、Polymarket 和网络上的任何主题，然后综合得出有根据的摘要 |
+| 16 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | **+747** | 3.9k | TypeScript | 超级游戏代理 — 推出您的第一款价值 10 万美元的 AI 游戏。 Unity 和 Unreal 适用于 20 多个编码代理（… |
+| 17 | *[chunkbuffer/gemma-3-local-ai-win64](https://github.com/chunkbuffer/gemma-3-local-ai-win64) | **+747** | 747 | Python | Gemma 3 — 独立 Windows 10/11 (x64) 本地 CUDA 12.8 / FP8 / GGUF 推理运行… |
+| 18 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | **+744** | 213.2k | TypeScript | 知识基础设施让您的座席变得更加聪明。通过一个 API 搜索、抓取和访问 550 多个数据提供商。 |
+| 19 | *[mattpocock/skills](https://github.com/mattpocock/skills) | **~+716** | 335.8k | Shell | 真正工程师的技能。直接来自我的 .agents 目录。 |
+| 20 | *[egretprairie62787/solana-bot-cli](https://github.com/egretprairie62787/solana-bot-cli) | **+711** | 711 | TypeScript | Solana — 适用于 Windows x64 (v2.4.5) 的低延迟 RPC 执行引擎、Jito MEV 捆绑包提交程… |
+| 21 | *[douglas3554/uniswap-v4-mev-bot](https://github.com/douglas3554/uniswap-v4-mev-bot) | **+698** | 698 | TypeScript | Uniswap V4 MEV Bot — 低延迟 RPC 执行引擎、Jito MEV 捆绑包提交程序和适用于 Windows… |
+| 22 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | **+695** | 92.9k | TypeScript | 开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Studio 应用程序创建和… |
+| 23 | *[sparktart87/localsend-pro](https://github.com/sparktart87/localsend-pro) | **+684** | 684 | Python | LocalSend — 独立的 Windows 10/11 (x64) 便携式工作区、配置文件和安装包 (v2.0.6)。 |
+| 24 | *[tantivyassembly/american-truck-simulator-companion-x64](https://github.com/tantivyassembly/american-truck-simulator-companion-x64) | **+679** | 679 | Python | American Truck Simulator — 独立 Windows 10/11 (x64) 便携式工作区、配置文件和安… |
+| 25 | *[statorwander4815/reaper-daw](https://github.com/statorwander4815/reaper-daw) | **+670** | 670 | Python | Reaper DAW — 独立 Windows 10/11 (x64) Reaper DAW 便携式工作室、VST3 音频工作… |
+| 26 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | **+648** | 34.8k | Dart | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
+| 27 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | **+647** | 3.8k | Python | Qwen3-0.6B 推理 (12 KB)、裸机可启动操作系统 (22 KB) 以及带有实时盲文 TUI (32 KB) 的从… |
+| 28 | *[ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | **+635** | 9.1k | JavaScript | 将旧的 Android 手机变成适用于 Windows、Linux 和 macOS 的可定制桌面面板和触摸控制平台。 124… |
+| 29 | *[gatehouse10/elite-dangerous-overlay-x64](https://github.com/gatehouse10/elite-dangerous-overlay-x64) | **+635** | 635 | C++ | Elite Dangerous — 独立的 64 位 Windows 训练器、内存热键管理器以及 Steam 和 Epic (… |
+| 30 | *[mays69426/oobabooga-webui](https://github.com/mays69426/oobabooga-webui) | **+625** | 625 | Python | Oobabooga — 独立 Windows 10/11 (x64) 本地 CUDA 12.8 / FP8 / GGUF 推理… |
 
-完整报告（含增速榜与数据说明）：[`reports/2026-11-29.md`](reports/2026-11-29.md)
+完整报告（含增速榜与数据说明）：[`reports/2026-11-30.md`](reports/2026-11-30.md)
 
 ---
 
