@@ -4,42 +4,42 @@
 与上一次快照对比算出日增 star，输出 Top 30 榜单并自动提交回本仓库。
 榜单里的仓库简介统一翻译成中文，不用再对着英文猜。
 
-## 最新一期 · 2026-11-30
+## 最新一期 · 2026-12-01
 
 | # | 仓库 | 今日 | 总星 | 语言 | 简介 |
 |---:|------|-----:|-----:|------|------|
-| 1 | [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | **+2,420** | 9.9k | Rust | Victory（Xbox 系列兼容层）针对 NVIDIA RTX 卡进行了调整：Series X 分辨率为 2560x1440… |
-| 2 | [stablyai/orca](https://github.com/stablyai/orca) | **+1,950** | 146.0k | TypeScript | Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远… |
-| 3 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | **+1,471** | 29.1k | Python | 用于错误搜寻和外部红队工作的 Claude Code 技能包 - 85 项技能、16 个斜线命令、涵盖 24 个核心漏洞类别的… |
-| 4 | [morluto/rea](https://github.com/morluto/rea) | **+1,349** | 483.8k | TypeScript | 使用代理对任何内容进行逆向工程，从应用程序行为到本机二进制文件。 |
-| 5 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | **+1,207** | 26.1k | Go | 积极维护ARTEX：AI自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3… |
-| 6 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | **+1,147** | 84.3k | TypeScript | 从任何计算机或手机控制 Claude Code、Codex 等的最佳方式 |
-| 7 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | **+998** | 2.5k | Python | f*ck_data_brokers.py 是一个免费的开源 Python 脚本，它代表您向数据代理发送选择退出和删除请求。 |
-| 8 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | **+909** | 91.0k | JavaScript | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Ki… |
-| 9 | *[NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) | **~+896** | 17.9k | Python | Auto Ontology 是一个 Python 框架，用于在数据上构建语义、基于图形的推理层。它为法学硕士和代理工作流程提供… |
-| 10 | [Reukix/Reloc](https://github.com/Reukix/Reloc) | **+838** | 3.7k | Swift | iOS配件级定位模拟器(iAP2 / MFi-v3 / NMEA) |
-| 11 | *[oatraven/pro-tools-audio-x64](https://github.com/oatraven/pro-tools-audio-x64) | **+788** | 788 | Python | Pro Tools — 独立的 Windows 10/11 (x64) 便携式工作区、配置文件和安装包 (v2.8.6)。 |
-| 12 | *[AttilaHuff/roblox-executor-x64](https://github.com/AttilaHuff/roblox-executor-x64) | **+774** | 774 | Lua | Roblox — Luau 脚本中心、自动农场配置、ESP 视觉模块和 Windows 10/11 (v3.6.2) 的传送配… |
-| 13 | [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | **+765** | 21.4k | Python | The only downloader you need. 下载器的集大成者。 |
-| 14 | *[syscall879/nsp-box-emulator-x64](https://github.com/syscall879/nsp-box-emulator-x64) | **+764** | 764 | Python | NSP Box — 独立的 Windows 10/11 (x64) 便携式工作区、配置文件和安装包 (v2.3.1)。 |
-| 15 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | **+756** | 77.7k | Python | AI 代理技能可研究 Reddit、X、YouTube、HN、Polymarket 和网络上的任何主题，然后综合得出有根据的摘要 |
-| 16 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | **+747** | 3.9k | TypeScript | 超级游戏代理 — 推出您的第一款价值 10 万美元的 AI 游戏。 Unity 和 Unreal 适用于 20 多个编码代理（… |
-| 17 | *[chunkbuffer/gemma-3-local-ai-win64](https://github.com/chunkbuffer/gemma-3-local-ai-win64) | **+747** | 747 | Python | Gemma 3 — 独立 Windows 10/11 (x64) 本地 CUDA 12.8 / FP8 / GGUF 推理运行… |
-| 18 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | **+744** | 213.2k | TypeScript | 知识基础设施让您的座席变得更加聪明。通过一个 API 搜索、抓取和访问 550 多个数据提供商。 |
-| 19 | *[mattpocock/skills](https://github.com/mattpocock/skills) | **~+716** | 335.8k | Shell | 真正工程师的技能。直接来自我的 .agents 目录。 |
-| 20 | *[egretprairie62787/solana-bot-cli](https://github.com/egretprairie62787/solana-bot-cli) | **+711** | 711 | TypeScript | Solana — 适用于 Windows x64 (v2.4.5) 的低延迟 RPC 执行引擎、Jito MEV 捆绑包提交程… |
-| 21 | *[douglas3554/uniswap-v4-mev-bot](https://github.com/douglas3554/uniswap-v4-mev-bot) | **+698** | 698 | TypeScript | Uniswap V4 MEV Bot — 低延迟 RPC 执行引擎、Jito MEV 捆绑包提交程序和适用于 Windows… |
-| 22 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | **+695** | 92.9k | TypeScript | 开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Studio 应用程序创建和… |
-| 23 | *[sparktart87/localsend-pro](https://github.com/sparktart87/localsend-pro) | **+684** | 684 | Python | LocalSend — 独立的 Windows 10/11 (x64) 便携式工作区、配置文件和安装包 (v2.0.6)。 |
-| 24 | *[tantivyassembly/american-truck-simulator-companion-x64](https://github.com/tantivyassembly/american-truck-simulator-companion-x64) | **+679** | 679 | Python | American Truck Simulator — 独立 Windows 10/11 (x64) 便携式工作区、配置文件和安… |
-| 25 | *[statorwander4815/reaper-daw](https://github.com/statorwander4815/reaper-daw) | **+670** | 670 | Python | Reaper DAW — 独立 Windows 10/11 (x64) Reaper DAW 便携式工作室、VST3 音频工作… |
-| 26 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | **+648** | 34.8k | Dart | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
-| 27 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | **+647** | 3.8k | Python | Qwen3-0.6B 推理 (12 KB)、裸机可启动操作系统 (22 KB) 以及带有实时盲文 TUI (32 KB) 的从… |
-| 28 | *[ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | **+635** | 9.1k | JavaScript | 将旧的 Android 手机变成适用于 Windows、Linux 和 macOS 的可定制桌面面板和触摸控制平台。 124… |
-| 29 | *[gatehouse10/elite-dangerous-overlay-x64](https://github.com/gatehouse10/elite-dangerous-overlay-x64) | **+635** | 635 | C++ | Elite Dangerous — 独立的 64 位 Windows 训练器、内存热键管理器以及 Steam 和 Epic (… |
-| 30 | *[mays69426/oobabooga-webui](https://github.com/mays69426/oobabooga-webui) | **+625** | 625 | Python | Oobabooga — 独立 Windows 10/11 (x64) 本地 CUDA 12.8 / FP8 / GGUF 推理… |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca) | **+2,953** | 149.0k | TypeScript | Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远… |
+| 2 | *[QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver) | **+2,762** | 3.1k | Rust |  |
+| 3 | *[readmet3xt-lab/foxhound](https://github.com/readmet3xt-lab/foxhound) | **+2,035** | 2.4k | Rust | Xbox 系列兼容层分支针对 NVIDIA RTX 进行了调整：DLSS 超分辨率和帧生成、Series X 配置文件上的原生… |
+| 4 | [morluto/rea](https://github.com/morluto/rea) | **+1,894** | 485.7k | TypeScript | 使用代理对任何内容进行逆向工程，从应用程序行为到本机二进制文件。 |
+| 5 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | **+1,869** | 28.0k | Go | ARTEX：人工智能自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3.0… |
+| 6 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | **+1,560** | 85.9k | TypeScript | 从任何计算机或手机控制 Claude Code、Codex 等的最佳方式 |
+| 7 | [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | **+1,444** | 11.3k | Rust | Victory（Xbox 系列兼容层）针对 NVIDIA RTX 卡进行了调整：Series X 分辨率为 2560x1440… |
+| 8 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | **+1,206** | 36.0k | Dart | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
+| 9 | [mattpocock/skills](https://github.com/mattpocock/skills) | **+1,110** | 337.0k | Shell | 真正工程师的技能。直接来自我的 .agents 目录。 |
+| 10 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | **+1,097** | 92.1k | JavaScript | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Ki… |
+| 11 | [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | **+1,089** | 22.5k | Python | The only downloader you need. 下载器的集大成者。 |
+| 12 | *[affaan-m/ECC](https://github.com/affaan-m/ECC) | **+1,071** | 314.3k | JavaScript | 代理利用性能优化系统。 Claude Code、Codex、Opencode、Cursor 等的技能、直觉、记忆、安全性和研究… |
+| 13 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | **+1,036** | 214.3k | TypeScript | Firecrawl 是让您的座席变得更聪明的知识基础设施。它将您的代理连接到网络以及我们的图书馆 Alexandria。 |
+| 14 | *[elkar84/openxcom-windows-strategy-game](https://github.com/elkar84/openxcom-windows-strategy-game) | **+1,036** | 1.3k | C++ | 免费开源《X-COM UFO Defense and Terror from the Deep》重制版，提供回合制战斗、战术任… |
+| 15 | *[xeno131747/unreal-engine-archive-explorer](https://github.com/xeno131747/unreal-engine-archive-explorer) | **+1,031** | 1.3k | C# | 免费的 Windows Unreal Engine 4 和 5 存档查看器可浏览 PAK 文件、检查游戏资源、预览 3D 模型… |
+| 16 | *[Nova0684/ffxiv-windows-launcher](https://github.com/Nova0684/ffxiv-windows-launcher) | **+1,018** | 1.3k | C# | 适用于 Windows 的免费开源 FFXIV 启动器，具有更快的登录速度、自动登录、Discord 集成和游戏增强功能。 |
+| 17 | *[Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | **+1,017** | 75.5k | Python | 从您的终端、应用程序、IDE 或手机免费使用 Claude Code、Codex、Antigravity、VSCode、Pi… |
+| 18 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | **+1,002** | 3.5k | Python | f*ck_data_brokers.py 是一个免费的开源 Python 脚本，它代表您向数据代理发送选择退出和删除请求。 |
+| 19 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | **+988** | 93.9k | TypeScript | 开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Studio 应用程序创建和… |
+| 20 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | **+969** | 78.7k | Python | AI 代理技能可研究 Reddit、X、YouTube、HN、Polymarket 和网络上的任何主题，然后综合得出有根据的摘要 |
+| 21 | *[pbakaus/impeccable](https://github.com/pbakaus/impeccable) | **+955** | 120.1k | Rust | 编码代理的设计词汇。更加优雅和大胆地进行引导，通过批评和审计进行审查，在人工智能发布之前抓住它。 |
+| 22 | *[storytold/craft-anything](https://github.com/storytold/craft-anything) | **+867** | 46.8k | Rust | 制作任何东西：了解任何软件的工作原理，并制作自己的软件。 |
+| 23 | *[yetone/magpie](https://github.com/yetone/magpie) | **+793** | 44.2k | Go | 汇集您支付的每个计划 - Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等… |
+| 24 | *[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | **+760** | 121.3k | Python | VoiceStudio 是 ElevenLabs 的开源、完全本地化替代方案 — 提供 646 种语言的语音克隆、语音设计、视… |
+| 25 | [Reukix/Reloc](https://github.com/Reukix/Reloc) | **+757** | 4.4k | Swift | iOS配件级定位模拟器(iAP2 / MFi-v3 / NMEA) |
+| 26 | *[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | **+749** | 156.8k | Python | 一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。 |
+| 27 | [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | **+741** | 9.9k | JavaScript | 将旧的 Android 手机变成适用于 Windows、Linux 和 macOS 的可定制桌面面板和触摸控制平台。 124… |
+| 28 | *[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | **~+708** | 76.9k | HTML | Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 P… |
+| 29 | *[Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) | **+688** | 1.4k | Go | Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Wi… |
+| 30 | *[gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) | **~+672** | 2.4k | Rust | 适用于 Windows 和 macOS 的快速文件管理器，永不冻结：选项卡、双窗格、文件夹存档、快速查看式预览。用 Rust… |
 
-完整报告（含增速榜与数据说明）：[`reports/2026-11-30.md`](reports/2026-11-30.md)
+完整报告（含增速榜与数据说明）：[`reports/2026-12-01.md`](reports/2026-12-01.md)
 
 ---
 
