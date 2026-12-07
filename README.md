@@ -4,42 +4,42 @@
 与上一次快照对比算出日增 star，输出 Top 30 榜单并自动提交回本仓库。
 榜单里的仓库简介统一翻译成中文，不用再对着英文猜。
 
-## 最新一期 · 2026-12-06
+## 最新一期 · 2026-12-07
 
 | # | 仓库 | 今日 | 总星 | 语言 | 简介 |
 |---:|------|-----:|-----:|------|------|
-| 1 | *[xerj-org/xerj](https://github.com/xerj-org/xerj) | **+2,180** | 25.0k | Rust | 用于机器人和代理的 AI 搜索引擎和 MCP 服务器。一种 Rust 二进制索引代码、文档、日志、JSONL/CSV 和 PD… |
-| 2 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | **+2,088** | 10.3k | Rust | 为 AI 代理构建的无头 Blender 的 1.2 MB 纯 Rust 重写 — 3D B-rep 建模引擎、CLI 和 M… |
-| 3 | [stablyai/orca](https://github.com/stablyai/orca) | **+1,786** | 158.8k | TypeScript | Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远… |
-| 4 | *[openai/mcpfs](https://github.com/openai/mcpfs) | **+1,532** | 2.0k | Rust | MCP 文件系统工具 |
-| 5 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | **+1,060** | 52.3k | C++ | 任何消费类硬件上的大人工智能模型：适用于 Windows / Linux / Mac 的一键安装。 Strata 推理引擎支持… |
-| 6 | [thesysdev/openui](https://github.com/thesysdev/openui) | **+1,033** | 18.5k | TypeScript | 生成式 UI 的开放标准 |
-| 7 | *[Ray-lea/Argus](https://github.com/Ray-lea/Argus) | **~+1,009** | 5.8k | Rust | 现代 Windows 任务管理器 · A modern task manager for Windows, built wit… |
-| 8 | [morluto/rea](https://github.com/morluto/rea) | **+922** | 490.7k | TypeScript | 对任何事物进行逆向工程，重新构想一切。 RE 从应用程序行为到本机二进制文件的任何内容。 不和谐：https://discor… |
-| 9 | [mattpocock/skills](https://github.com/mattpocock/skills) | **+894** | 340.7k | Shell | 真正工程师的技能。直接来自我的 .agents 目录。 |
-| 10 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | **+796** | 90.5k | TypeScript | 从任何计算机或手机控制 Claude Code、Codex 等的最佳方式 |
-| 11 | *[rinbayconra1977/mit-institute-free-ai-api](https://github.com/rinbayconra1977/mit-institute-free-ai-api) | **+749** | 1.2k | — | 麻省理工学院 - 人工智能研究所。免费 AI API：所有顶级模型（Claude、GPT、GLM）均通过一个 OpenAI 兼… |
-| 12 | *[okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) | **+733** | 1.2k | — | 适用于 Blender 的 AI 助手和 MCP 服务器：可视化聊天、场景工具、多代理工作流。可与 ChatGPT/GPT、C… |
-| 13 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | **+722** | 39.1k | Dart | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
-| 14 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | **+683** | 159.6k | Python | 一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。 |
-| 15 | *[Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | **~+664** | 77.5k | Python | 从您的终端、应用程序、IDE 或手机免费使用 Claude Code、Codex、Antigravity、VSCode、Pi… |
-| 16 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | **+587** | 33.0k | Go | ARTEX：人工智能自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3.0… |
-| 17 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | **+584** | 95.0k | JavaScript | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Ki… |
-| 18 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | **+570** | 123.7k | Python | VoiceStudio 是 ElevenLabs 的开源、完全本地化替代方案 — 提供 646 种语言的语音克隆、语音设计、视… |
-| 19 | *[tt-a1i/archify](https://github.com/tt-a1i/archify) | **+539** | 104.0k | JavaScript | 将任何想法、计划或代码库转化为交互式图表或一页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。克劳德代码、法典、光标… |
-| 20 | [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) | **+536** | 5.9k | Rust | 实际上速度很快的程序化视频渲染框架 |
-| 21 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | **+515** | 3.9k | C++ | 在 Windows 桌面上运行 macOS 应用程序，并使用后台运行时和集成的应用程序窗口。 |
-| 22 | *[tyr0nsur/Darner](https://github.com/tyr0nsur/Darner) | **+511** | 1.9k | HLSL | Darner：Windows PC 上 Xbox Series X\|S 游戏的模拟器。镜子每分钟同步一次。请报告问题并将 P… |
-| 23 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | **+491** | 49.3k | Rust | 制作任何东西：了解任何软件的工作原理，并制作自己的软件。 |
-| 24 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | **+476** | 122.7k | Rust | 编码代理的设计词汇。更加优雅和大胆地进行引导，通过批评和审计进行审查，在人工智能发布之前抓住它。 |
-| 25 | *[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | **~+460** | 79.7k | HTML | 适用于 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder… |
-| 26 | *[unslothai/unsloth](https://github.com/unslothai/unsloth) | **+415** | 81.3k | Python | 用于运行和训练法学硕士和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-… |
-| 27 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | **+402** | 217.3k | TypeScript | Firecrawl 是让您的座席变得更聪明的知识基础设施。它将您的代理连接到网络以及我们的图书馆 Alexandria。 |
-| 28 | *[Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | **~+402** | 157.5k | Python | 将任何代码库及其文档、SQL 架构、配置和 PDF 转换为可查询的知识图。适用于 Claude Code、Cursor、Cod… |
-| 29 | *[ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | **+400** | 137.7k | C++ | C/C++ 中的 LLM 推理 |
-| 30 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | **+376** | 96.4k | TypeScript | 开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Studio 应用程序创建和… |
+| 1 | *[larpcity/larp](https://github.com/larpcity/larp) | **+3,798** | 6.9k | HLSL | larp (CNF Build) - GPL-3.0 或更高版本的 Xbox 系列到 Windows D3D12 兼容层源（提… |
+| 2 | [stablyai/orca](https://github.com/stablyai/orca) | **+2,680** | 161.5k | TypeScript | Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远… |
+| 3 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | **+1,491** | 11.8k | Rust | 为 AI 代理构建的无头 Blender 的 1.2 MB 纯 Rust 重写 — 3D B-rep 建模引擎、CLI 和 M… |
+| 4 | [thesysdev/openui](https://github.com/thesysdev/openui) | **+1,240** | 19.7k | TypeScript | 生成式 UI 的开放标准 |
+| 5 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | **+1,059** | 91.6k | TypeScript | 从任何计算机或手机控制 Claude Code、Codex 等的最佳方式 |
+| 6 | [morluto/rea](https://github.com/morluto/rea) | **+1,036** | 491.8k | TypeScript | 对任何事物进行逆向工程，重新构想一切。 RE 从应用程序行为到本机二进制文件的任何内容。 不和谐：https://discor… |
+| 7 | [mattpocock/skills](https://github.com/mattpocock/skills) | **+797** | 341.5k | Shell | 真正工程师的技能。直接来自我的 .agents 目录。 |
+| 8 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | **+764** | 104.7k | JavaScript | 将任何想法、计划或代码库转化为交互式图表或一页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。克劳德代码、法典、光标… |
+| 9 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | **+762** | 4.7k | C++ | 在 Windows 桌面上运行 macOS 应用程序，并使用后台运行时和集成的应用程序窗口。 |
+| 10 | *[openai/mcpfs](https://github.com/openai/mcpfs) | **+729** | 2.7k | Rust | MCP 文件系统工具 |
+| 11 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | **+687** | 39.8k | Dart | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
+| 12 | [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop) | **+654** | 2.3k | C# | 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、Media… |
+| 13 | *[xikhar/pixelcore](https://github.com/xikhar/pixelcore) | **+653** | 1.1k | JavaScript | 制作像素艺术游戏和动画的特工技能 |
+| 14 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | **+650** | 33.6k | Go | ARTEX：人工智能自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3.0… |
+| 15 | *[google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers) | **+621** | 1.0k | Lean | Lean 4 中经过机器检查的数学和计算机科学形式化的开放集合 |
+| 16 | *[Infisical/infisical](https://github.com/Infisical/infisical) | **+598** | 32.8k | TypeScript | Infisical 是用于保护秘密、证书、访问和 AI 代理的开源平台。 |
+| 17 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | **+546** | 123.2k | Rust | 编码代理的设计词汇。更加优雅和大胆地进行引导，通过批评和审计进行审查，在人工智能发布之前抓住它。 |
+| 18 | *[onekb/OpenUU](https://github.com/onekb/OpenUU) | **+540** | 1.2k | Swift |  |
+| 19 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | **+513** | 160.1k | Python | 一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。 |
+| 20 | *[bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | **+506** | 91.9k | C++ | 比特币核心集成/暂存树 |
+| 21 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | **+475** | 81.8k | Python | 用于运行和训练法学硕士和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-… |
+| 22 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | **+472** | 95.4k | JavaScript | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Ki… |
+| 23 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | **+467** | 96.8k | TypeScript | 开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Studio 应用程序创建和… |
+| 24 | [LumineResearch/Lumine2](https://github.com/LumineResearch/Lumine2) | **+467** | 1.1k | Python |  |
+| 25 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | **+460** | 49.7k | Rust | 制作任何东西：了解任何软件的工作原理，并制作自己的软件。 |
+| 26 | *[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | **+445** | 81.6k | Python | 排名第一的代理社交搜索引擎。 AI 代理技能可研究 Reddit、X、YouTube、TikTok、HN、Polymarket… |
+| 27 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | **+433** | 157.9k | Python | 将任何代码库及其文档、SQL 架构、配置和 PDF 转换为可查询的知识图。适用于 Claude Code、Cursor、Cod… |
+| 28 | *[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | **+425** | 36.0k | Python | 用于错误搜寻和外部红队工作的 Claude Code 技能包 - 85 项技能、16 个斜线命令、涵盖 24 个核心漏洞类别的… |
+| 29 | *[margbug01/MyDouyin](https://github.com/margbug01/MyDouyin) | **~+425** | 2.5k | Go | 开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓… |
+| 30 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | **+406** | 80.1k | HTML | 适用于 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder… |
 
-完整报告（含增速榜与数据说明）：[`reports/2026-12-06.md`](reports/2026-12-06.md)
+完整报告（含增速榜与数据说明）：[`reports/2026-12-07.md`](reports/2026-12-07.md)
 
 ---
 
