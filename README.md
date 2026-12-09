@@ -4,42 +4,42 @@
 与上一次快照对比算出日增 star，输出 Top 30 榜单并自动提交回本仓库。
 榜单里的仓库简介统一翻译成中文，不用再对着英文猜。
 
-## 最新一期 · 2026-12-08
+## 最新一期 · 2026-12-09
 
 | # | 仓库 | 今日 | 总星 | 语言 | 简介 |
 |---:|------|-----:|-----:|------|------|
-| 1 | [stablyai/orca](https://github.com/stablyai/orca) | **+3,684** | 165.2k | TypeScript | Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远… |
-| 2 | [larpcity/larp](https://github.com/larpcity/larp) | **+3,521** | 10.4k | HLSL | larp (CNF Build) - GPL-3.0 或更高版本的 Xbox 系列到 Windows D3D12 兼容层源（提… |
-| 3 | *[Niko1221/Strata](https://github.com/Niko1221/Strata) | **~+2,414** | 57.2k | C++ | 任何消费类硬件上的大人工智能模型：适用于 Windows / Linux / Mac 的一键安装。 Strata 推理引擎支持… |
-| 4 | *[microsoft/FreeHand](https://github.com/microsoft/FreeHand) | **~+2,142** | 7.0k | Python | 一种将决策留给模型的代理工具：一个 bash 工具、一个约 200 字的提示、模型自行管理的上下文以及用于上下文、成本和时间的… |
-| 5 | *[HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | **+1,920** | 3.1k | JavaScript | 游戏一切：玩游戏。学习任何东西 |
-| 6 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | **+1,577** | 13.3k | Rust | 为 AI 代理构建的无头 Blender 的 1.2 MB 纯 Rust 重写 — 3D B-rep 建模引擎、CLI 和 M… |
-| 7 | *[Ray-lea/Argus](https://github.com/Ray-lea/Argus) | **~+1,564** | 8.9k | Rust | 现代 Windows 任务管理器 · A modern task manager for Windows, built wit… |
-| 8 | *[MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) | **+1,500** | 2.1k | C++ |  |
-| 9 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | **+1,374** | 92.9k | TypeScript | 从任何计算机或手机控制 Claude Code、Codex 等的最佳方式 |
-| 10 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | **+1,348** | 106.1k | JavaScript | 将任何想法、计划或代码库转化为交互式图表或一页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。克劳德代码、法典、光标… |
-| 11 | [morluto/rea](https://github.com/morluto/rea) | **+1,290** | 493.1k | TypeScript | 对任何事物进行逆向工程，重新构想一切。 RE 从应用程序行为到本机二进制文件的任何内容。 不和谐：https://discor… |
-| 12 | *[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | **~+1,232** | 12.3k | Rust | 开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们可以在日常 Mac 和 PC 上运行。适用于 Apple… |
-| 13 | *[affaan-m/ECC](https://github.com/affaan-m/ECC) | **+1,050** | 318.9k | JavaScript | 代理利用性能优化系统。 Claude Code、Codex、Opencode、Cursor 等的技能、直觉、记忆、安全性和研究… |
-| 14 | [mattpocock/skills](https://github.com/mattpocock/skills) | **+952** | 342.5k | Shell | 真正工程师的技能。直接来自我的 .agents 目录。 |
-| 15 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | **+854** | 34.5k | Go | ARTEX：人工智能自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3.0… |
-| 16 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | **+843** | 160.9k | Python | 一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。 |
-| 17 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | **+776** | 40.6k | Dart | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
-| 18 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | **+765** | 5.4k | C++ | 在 Windows 桌面上运行 macOS 应用程序，并使用后台运行时和集成的应用程序窗口。 |
-| 19 | *[xerj-org/xerj](https://github.com/xerj-org/xerj) | **+673** | 25.9k | Rust | 用于机器人和代理的 AI 搜索引擎和 MCP 服务器。一种 Rust 二进制索引代码、文档、日志、JSONL/CSV 和 PD… |
-| 20 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | **+633** | 123.8k | Rust | 编码代理的设计词汇。更加优雅和大胆地进行引导，通过批评和审计进行审查，在人工智能发布之前抓住它。 |
-| 21 | *[xikhar/pixelcore](https://github.com/xikhar/pixelcore) | **+598** | 1.7k | JavaScript | 制作像素艺术游戏和动画的特工技能 |
-| 22 | *[jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | **+579** | 32.5k | JavaScript | 让任何网站成为您的 CLI 并为 AI 代理（Claude Code、Cursor、MCP）自动化您登录的 Chrome。 1… |
-| 23 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | **+561** | 82.2k | Python | 排名第一的代理社交搜索引擎。 AI 代理技能可研究 Reddit、X、YouTube、TikTok、HN、Polymarket… |
-| 24 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | **+554** | 50.3k | Rust | 制作任何东西：了解任何软件的工作原理，并制作自己的软件。 |
-| 25 | *[EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) | **+545** | 877 | Rust | Blender MCP，使用 Rust。工具调用速度提高 20 倍。 |
-| 26 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | **+539** | 80.6k | HTML | 适用于 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder… |
-| 27 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | **+524** | 82.3k | Python | 用于运行和训练法学硕士和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-… |
-| 28 | [Infisical/infisical](https://github.com/Infisical/infisical) | **+524** | 33.3k | TypeScript | Infisical 是用于保护秘密、证书、访问和 AI 代理的开源平台。 |
-| 29 | [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop) | **+512** | 2.8k | C# | 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、Media… |
-| 30 | *[VUILabsAI/Luna-Translator](https://github.com/VUILabsAI/Luna-Translator) | **+509** | 5.7k | TypeScript | 自托管实时语音到语音翻译，带有实时字幕和翻译音频。 Web 社区版和 VUI Labs v3 API 的 Go 快速入门。 |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca) | **+3,058** | 168.2k | TypeScript | Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远… |
+| 2 | [larpcity/larp](https://github.com/larpcity/larp) | **+2,650** | 13.1k | HLSL | larp (CNF Build) - GPL-3.0 或更高版本的 Xbox 系列到 Windows D3D12 兼容层源（提… |
+| 3 | [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | **+1,922** | 8.9k | Python | 一种将决策留给模型的代理工具：一个 bash 工具、一个约 200 字的提示、模型自行管理的上下文以及用于上下文、成本和时间的… |
+| 4 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | **+1,594** | 13.9k | Rust | 开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们可以在日常 Mac 和 PC 上运行。适用于 Apple… |
+| 5 | *[hindsightai/hindsight](https://github.com/hindsightai/hindsight) | **+1,473** | 66.9k | Python | 事后诸葛亮：智能体的学习记忆 |
+| 6 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | **+1,318** | 14.7k | Rust | 用于 AI 代理的 1.2 MB 纯 Rust 3D 建模引擎，无头 Blender 的独立替代品：B-rep 建模、CLI… |
+| 7 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | **+1,200** | 58.4k | C++ | 任何消费类硬件上的大人工智能模型：适用于 Windows / Linux / Mac 的一键安装。 Strata 推理引擎支持… |
+| 8 | *[usemoss/moss](https://github.com/usemoss/moss) | **+1,197** | 2.4k | Python | 低延迟 LLM 推理，具有针对语音、Web 和长时间运行代理的内置检索。 Python、TypeScript 和 OpenAI… |
+| 9 | [morluto/rea](https://github.com/morluto/rea) | **+1,139** | 494.2k | TypeScript | 对任何事物进行逆向工程，重新构想一切。 RE 从应用程序行为到本机二进制文件的任何内容。 不和谐：https://discor… |
+| 10 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | **+1,121** | 94.1k | TypeScript | 从任何计算机或手机控制 Claude Code、Codex 等的最佳方式 |
+| 11 | *[sai2fast/zword](https://github.com/sai2fast/zword) | **+858** | 1.6k | Rust | 为人工智能代理构建的逆向工程引擎。在几秒钟内反编译整个二进制文件；每个答案都有原始字节支持。 |
+| 12 | [mattpocock/skills](https://github.com/mattpocock/skills) | **+856** | 343.3k | Shell | 真正工程师的技能。直接来自我的 .agents 目录。 |
+| 13 | *[mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote) | **+832** | 1.2k | TypeScript | 不仅仅是 Notion、Miro 和 Microsoft Office。 MRNote 是下一代 AI 工作区，它将写作、绘图… |
+| 14 | *[amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness) | **+826** | 16.9k | TypeScript | 用于学习困难事物的代理工具。 |
+| 15 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | **+788** | 6.2k | C++ | 在 Windows 桌面上运行 macOS 应用程序，并使用后台运行时和集成的应用程序窗口。 |
+| 16 | [xerj-org/xerj](https://github.com/xerj-org/xerj) | **+771** | 26.6k | Rust | 用于机器人和代理的 AI 搜索引擎和 MCP 服务器。一种 Rust 二进制索引代码、文档、日志、JSONL/CSV 和 PD… |
+| 17 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | **+753** | 3.9k | JavaScript | 游戏一切：玩游戏。学习任何东西 |
+| 18 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | **+732** | 35.2k | Go | ARTEX：人工智能自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3.0… |
+| 19 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | **+726** | 41.3k | Dart | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
+| 20 | *[QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) | **+670** | 1.1k | Rust | 独立 Rust .exe 中的快速本机 Windows 10/11 命令运行程序、智能 Web 蒸馏器和 MCP 服务器 |
+| 21 | *[bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass) | **~+633** | 2.9k | TypeScript | React 的开源玻璃控件：每个按钮、开关和滑块都是具有弹簧物理原理的折射 WebGL 镜头。 |
+| 22 | *[rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | **+622** | 82.7k | Python | 学习人工智能工程！学习它。建造它。寄给别人。 |
+| 23 | *[jesdga95/basalt](https://github.com/jesdga95/basalt) | **~+613** | 4.9k | C++ | 针对 NVIDIA Blackwell 优化的本地推理引擎 |
+| 24 | *[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | **+603** | 9.5k | Python | 红队自主黑客代理 |
+| 25 | *[ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | **+581** | 62.5k | TypeScript | 用于编码代理的 Chrome DevTools |
+| 26 | *[flectar/mail](https://github.com/flectar/mail) | **~+580** | 3.7k | Rust | 为了速度而从头开始构建。 Flectar Mail 提供本机性能、即时启动以及闲置时约 20 MB 的专用内存。 |
+| 27 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | **+519** | 50.8k | Rust | 制作任何东西：了解任何软件的工作原理，并制作自己的软件。 |
+| 28 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | **+517** | 161.4k | Python | 一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。 |
+| 29 | *[obra/superpowers](https://github.com/obra/superpowers) | **+511** | 335.2k | Shell | 有效的代理技能框架和软件开发方法。 |
+| 30 | *[Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | **+509** | 158.9k | Python | 将任何代码库及其文档、SQL 架构、配置和 PDF 转换为可查询的知识图。适用于 Claude Code、Cursor、Cod… |
 
-完整报告（含增速榜与数据说明）：[`reports/2026-12-08.md`](reports/2026-12-08.md)
+完整报告（含增速榜与数据说明）：[`reports/2026-12-09.md`](reports/2026-12-09.md)
 
 ---
 
