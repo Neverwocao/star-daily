@@ -4,42 +4,42 @@
 与上一次快照对比算出日增 star，输出 Top 30 榜单并自动提交回本仓库。
 榜单里的仓库简介统一翻译成中文，不用再对着英文猜。
 
-## 最新一期 · 2026-12-15
+## 最新一期 · 2026-12-16
 
 | # | 仓库 | 今日 | 总星 | 语言 | 简介 |
 |---:|------|-----:|-----:|------|------|
-| 1 | *[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | **+5,071** | 5.1k | Python | OpenAI Skydive 的排名第一的开源替代方案。说话，咔哒一声。适用于 macOS 的语音 + 屏幕代理，适用于任何型… |
-| 2 | [stablyai/orca](https://github.com/stablyai/orca) | **+3,611** | 185.7k | TypeScript | Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远… |
-| 3 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | **+3,500** | 106.4k | TypeScript | 开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Studio 应用程序创建和… |
-| 4 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | **+3,342** | 56.6k | Dart | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
-| 5 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | **+2,645** | 28.0k | Rust | 用于 AI 代理的 1.2 MB 纯 Rust 3D 建模引擎，无头 Blender 的独立替代品：B-rep 建模、CLI… |
-| 6 | *[twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | **~+2,637** | 17.2k | TypeScript | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \|… |
-| 7 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | **+2,085** | 9.0k | Python | f*ck_data_brokers.py 是一个免费的开源 Python 脚本，它代表您向数据代理发送选择退出和删除请求。 |
-| 8 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | **+1,586** | 42.7k | Go | ARTEX：人工智能自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3.0… |
-| 9 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | **+1,548** | 101.7k | TypeScript | 从任何计算机或手机控制 Claude Code、Codex 等的最佳方式 |
-| 10 | *[Koimsurai/Arke](https://github.com/Koimsurai/Arke) | **~+1,371** | 15.0k | Rust | 一款快速、美观的 Windows 文件浏览器，永远不会让您等待。使用 Rust 和 GPUI 构建。 |
-| 11 | [tiann/iDroid](https://github.com/tiann/iDroid) | **+1,318** | 13.9k | C++ | 打开一个应用程序。你在 iOS 中。 |
-| 12 | [morluto/rea](https://github.com/morluto/rea) | **+1,301** | 500.4k | TypeScript | 对任何事物进行逆向工程，重新构想一切。 RE 从应用程序行为到本机二进制文件的任何内容。 不和谐：https://discor… |
-| 13 | [mattpocock/skills](https://github.com/mattpocock/skills) | **+1,216** | 348.1k | Shell | 真正工程师的技能。直接来自我的 .agents 目录。 |
-| 14 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | **+1,097** | 41.1k | JavaScript | 免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。可… |
-| 15 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | **+964** | 64.1k | C++ | 任何消费类硬件上的大人工智能模型：适用于 Windows / Linux / Mac 的一键安装。 Strata 推理引擎支持… |
-| 16 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | **+903** | 213.8k | JavaScript | 让你的人工智能代理像房间里最懒的高级开发人员一样思考。最好的代码是你从未编写过的代码。 |
-| 17 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | **+882** | 128.4k | Python | VoiceStudio 是 ElevenLabs 的开源、完全本地化替代方案 — 提供 646 种语言的语音克隆、语音设计、视… |
-| 18 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | **+846** | 272.9k | Python | 与您共同成长的代理商 |
-| 19 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | **+792** | 110.8k | JavaScript | 将任何想法、计划或代码库转化为交互式图表或一页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。克劳德代码、法典、光标… |
-| 20 | *[kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) | **+788** | 18.7k | JavaScript | dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新… |
-| 21 | [cursor/plugins](https://github.com/cursor/plugins) | **+771** | 25.3k | TypeScript | 光标插件规范和官方插件 |
-| 22 | *[Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | **+737** | 80.4k | Python | 从您的终端、应用程序、IDE 或手机免费使用 Claude Code、Codex、Antigravity、VSCode、Pi… |
-| 23 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | **+694** | 73.6k | Python | 事后诸葛亮：智能体的学习记忆 |
-| 24 | *[deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | **+678** | 295.5k | TypeScript | DeepSeek Harness：一切都是插件。 |
-| 25 | *[affaan-m/ECC](https://github.com/affaan-m/ECC) | **+641** | 323.4k | JavaScript | 代理利用性能优化系统。 Claude Code、Codex、Opencode、Cursor 等的技能、直觉、记忆、安全性和研究… |
-| 26 | *[future-agi/omega](https://github.com/future-agi/omega) | **+601** | 821 | TypeScript | 用于长期运行、自我改进的自主 AI 代理和代理团队的下一代开源框架 (Apache-2.0) |
-| 27 | *[AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | **+545** | 41.1k | Rust | 数百个模型和提供商。一个命令即可查找您的硬件上运行的内容。 |
-| 28 | *[anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) | **+541** | 24.8k | Rust | isterdownloadmanager：终极开源、无尘室下载管理器，使用纯 Rust 从头编写，适用于 Windows、Ma… |
-| 29 | *[longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) | **+534** | 23.0k | Rust | Rust GUI 组件，用于使用 GPUI 构建出色的跨平台桌面应用程序。 |
-| 30 | *[ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | **+532** | 16.8k | JavaScript | 将旧的 Android 手机变成适用于 Windows、Linux 和 macOS 的可定制桌面面板和触摸控制平台。 124… |
+| 1 | *[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | **+7,911** | 13.0k | Python | OpenAI Skydive 的排名第一的开源替代方案。说话，咔哒一声。适用于 macOS 的语音 + 屏幕代理，适用于任何型… |
+| 2 | [stablyai/orca](https://github.com/stablyai/orca) | **+2,083** | 187.8k | TypeScript | Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远… |
+| 3 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | **+1,547** | 58.1k | Dart | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
+| 4 | *[Ray-lea/Argus](https://github.com/Ray-lea/Argus) | **~+1,478** | 22.3k | Rust | 现代 Windows 任务管理器 · A modern task manager for Windows, built wit… |
+| 5 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | **+1,373** | 107.8k | TypeScript | 开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Studio 应用程序创建和… |
+| 6 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | **+1,064** | 18.3k | TypeScript | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \|… |
+| 7 | [mattpocock/skills](https://github.com/mattpocock/skills) | **+888** | 349.0k | Shell | 真正工程师的技能。直接来自我的 .agents 目录。 |
+| 8 | *[saadkamal/opensky](https://github.com/saadkamal/opensky) | **+882** | 1.6k | JavaScript | 适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 的最佳开源替代方案。使用 ChatGPT… |
+| 9 | [Koimsurai/Arke](https://github.com/Koimsurai/Arke) | **+809** | 15.8k | Rust | 一款快速、美观的 Windows 文件浏览器，永远不会让您等待。使用 Rust 和 GPUI 构建。 |
+| 10 | [morluto/rea](https://github.com/morluto/rea) | **+804** | 501.2k | TypeScript | 对任何事物进行逆向工程，重新构想一切。 RE 从应用程序行为到本机二进制文件的任何内容。 不和谐：https://discor… |
+| 11 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | **+798** | 43.5k | Go | ARTEX：人工智能自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3.0… |
+| 12 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | **+769** | 9.8k | Python | f*ck_data_brokers.py 是一个免费的开源 Python 脚本，它代表您向数据代理发送选择退出和删除请求。 |
+| 13 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | **+712** | 102.4k | TypeScript | 从任何计算机或手机控制 Claude Code、Codex 等的最佳方式 |
+| 14 | *[obra/superpowers](https://github.com/obra/superpowers) | **~+613** | 338.9k | Shell | 有效的代理技能框架和软件开发方法。 |
+| 15 | [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) | **+571** | 1.5k | Objective-C |  |
+| 16 | [tiann/iDroid](https://github.com/tiann/iDroid) | **+546** | 14.4k | C++ | 打开一个应用程序。你在 iOS 中。 |
+| 17 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | **+506** | 41.6k | JavaScript | 免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。可… |
+| 18 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | **+478** | 273.4k | Python | 与您共同成长的代理商 |
+| 19 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | **+454** | 64.6k | C++ | 任何消费类硬件上的大人工智能模型：适用于 Windows / Linux / Mac 的一键安装。 Strata 推理引擎支持… |
+| 20 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | **+416** | 111.3k | JavaScript | 将任何想法、计划或代码库转化为交互式图表或一页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。克劳德代码、法典、光标… |
+| 21 | *[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | **+398** | 70.7k | HTML | 从氛围编码到代理工程 - 实践使克劳德变得完美 |
+| 22 | *[Zen-Labs-Corp/hatamoto](https://github.com/Zen-Labs-Corp/hatamoto) | **+397** | 1.6k | Go | Hatamoto：Go 中的快速、安全、自托管 CMS，具有签名的 WebAssembly 插件和自动更新以及内置的 AI 分析 |
+| 23 | *[Eynnzerr/TelemetryCleaner](https://github.com/Eynnzerr/TelemetryCleaner) | **~+394** | 10.0k | Kotlin | 基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块 |
+| 24 | *[alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | **~+368** | 8.6k | Assembly | 除了 Linux、CUDA 和操作系统之外：裸机 UEFI Ring-0 自进化 AI 操作系统在纯 x86-64 NASM… |
+| 25 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | **+364** | 323.7k | JavaScript | 代理利用性能优化系统。 Claude Code、Codex、Opencode、Cursor 等的技能、直觉、记忆、安全性和研究… |
+| 26 | *[zed-industries/gpui](https://github.com/zed-industries/gpui) | **~+351** | 7.2k | Rust | 一个 GPU 加速的 Rust 开源 UI 框架，结合了立即模式和保留模式。 🚀 |
+| 27 | *[abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | **~+336** | 5.3k | Go | 单个二进制文件中的开源、自托管客户支持台。 Intercom、Zendesk、Chatwoot 的轻量级替代品。 |
+| 28 | *[OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | **+332** | 88.9k | Python | 使用 AI 代理创建和编辑视频。 OpenMontage 是一个开源视频制作系统，可将简单的语言提示转化为完整的视频，从脚本和… |
+| 29 | *[concord-net/FlClash](https://github.com/concord-net/FlClash) | **+332** | 70.1k | Dart | 一款基于ClashMeta的多平台代理客户端，简单易用，开源无广告。 |
+| 30 | *[KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) | **+319** | 36.9k | C# | 免费的开源文件转换器。通过拖放功能离线转换 300 多种格式 — 图像、PDF、Word、Excel、PowerPoint、H… |
 
-完整报告（含增速榜与数据说明）：[`reports/2026-12-15.md`](reports/2026-12-15.md)
+完整报告（含增速榜与数据说明）：[`reports/2026-12-16.md`](reports/2026-12-16.md)
 
 ---
 
