@@ -4,42 +4,42 @@
 与上一次快照对比算出日增 star，输出 Top 30 榜单并自动提交回本仓库。
 榜单里的仓库简介统一翻译成中文，不用再对着英文猜。
 
-## 最新一期 · 2026-12-24
+## 最新一期 · 2026-12-25
 
 | # | 仓库 | 今日 | 总星 | 语言 | 简介 |
 |---:|------|-----:|-----:|------|------|
-| 1 | [anomalyco/blood](https://github.com/anomalyco/blood) | **+3,304** | 7.9k | C | 一种用于构建任何东西的快速语言。 |
-| 2 | [stablyai/orca](https://github.com/stablyai/orca) | **+2,929** | 208.7k | TypeScript | Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远… |
-| 3 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | **+2,299** | 73.1k | Dart | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进… |
-| 4 | *[PycKamil/skyfall](https://github.com/PycKamil/skyfall) | **+1,743** | 2.2k | Swift | 由 Gemma 和 Apple Core AI 提供支持的本地优先 macOS 计算机使用代理。它可以理解您的屏幕并提出操作建… |
-| 5 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | **+1,728** | 35.0k | Rust | 现代 Windows 任务管理器 · A modern task manager for Windows, built wit… |
-| 6 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | **+1,344** | 41.9k | Python | OpenAI Skydive 的排名第一的开源替代方案。说话，咔哒一声。适用于 macOS 的语音 + 屏幕代理，适用于任何型… |
-| 7 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | **+1,214** | 23.6k | — | MIT + NO CLAUDE 许可证 (MITNC-1.0)：MIT 风格的许可条款，适用于除 Anthropic、PBC… |
-| 8 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | **+1,209** | 168.8k | Python | 一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。 |
-| 9 | [Koimsurai/Arke](https://github.com/Koimsurai/Arke) | **+1,066** | 25.5k | Rust | 一款快速、美观的 Windows 文件浏览器，永远不会让您等待。使用 Rust 和 GPUI 构建。 |
-| 10 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | **+1,038** | 110.1k | TypeScript | 从任何计算机或手机控制 Claude Code、Codex 等的最佳方式 |
-| 11 | [morluto/rea](https://github.com/morluto/rea) | **+1,029** | 509.2k | TypeScript | 对任何事物进行逆向工程，重新构想一切。 RE 从应用程序行为到本机二进制文件的任何内容。 不和谐：https://discor… |
-| 12 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | **+944** | 51.0k | Go | ARTEX：人工智能自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3.0… |
-| 13 | [21ar/open-ui](https://github.com/21ar/open-ui) | **+902** | 3.8k | Python | 为设计师和开发人员精心策划的真实世界 UI 交互、运动模式和设计指南合集。 |
-| 14 | *[openhackai/OpenHack](https://github.com/openhackai/OpenHack) | **~+882** | 5.8k | TypeScript | #1 开源渗透测试工具 |
-| 15 | [anthropics/rattle](https://github.com/anthropics/rattle) | **+822** | 32.6k | Rust |  |
-| 16 | *[mattpocock/skills](https://github.com/mattpocock/skills) | **~+763** | 356.4k | Shell | 真正工程师的技能。直接来自我的 .agents 目录。 |
-| 17 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | **+722** | 37.0k | Rust | 用于 AI 代理的 1.2 MB 纯 Rust 3D 建模引擎，无头 Blender 的独立替代品：B-rep 建模、CLI… |
-| 18 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | **+651** | 113.0k | TypeScript | 开源 AI 视频编辑器：使用 Claude Code、Codex 或 HyperFrames Studio 应用程序编辑您的素… |
-| 19 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | **+597** | 43.2k | Python | “Vibe-Trading：您的个人交易代理” |
-| 20 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | **+552** | 327.6k | JavaScript | 代理利用性能优化系统。 Claude Code、Codex、Opencode、Cursor 等的技能、直觉、记忆、安全性和研究… |
-| 21 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | **+524** | 134.8k | Python | VoiceStudio 是 ElevenLabs 的开源、完全本地化替代方案 — 提供 646 种语言的语音克隆、语音设计、视… |
-| 22 | *[Ikaleio/dubias](https://github.com/Ikaleio/dubias) | **~+510** | 7.1k | TypeScript | 使用共享 Web 和 Bun CLI 参考库对指纹检测进行建模 |
-| 23 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | **+506** | 23.3k | Python | 红队自主黑客代理 |
-| 24 | *[Niko1221/Strata](https://github.com/Niko1221/Strata) | **+476** | 68.5k | C++ | 任何消费类硬件上的大人工智能模型：适用于 Windows / Linux / Mac 的一键安装。 Strata 推理引擎支持… |
-| 25 | *[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | **+454** | 133.0k | JavaScript | 赋予编码代理品味的代理技能：艺术指导、参考图像和浏览器检查，而不是通用的 AI 页面 |
-| 26 | *[pbakaus/impeccable](https://github.com/pbakaus/impeccable) | **+431** | 130.3k | Rust | 编码代理的设计词汇。更加优雅和大胆地进行引导，通过批评和审计进行审查，在人工智能发布之前抓住它。 |
-| 27 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | **+429** | 54.8k | Python | 超过 3,925 个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini… |
-| 28 | *[earendil-works/pi](https://github.com/earendil-works/pi) | **+427** | 129.1k | TypeScript | AI代理工具包：统一LLM API、代理循环、TUI、编码代理CLI |
-| 29 | *[alibaba/open-code-review](https://github.com/alibaba/open-code-review) | **+403** | 60.5k | Go | 安全、快速、高效，经过阿里巴巴规模的实战考验。混合架构代码审查工具：确定性管道+LLM代理，精确的行级注释，内置多语言规则集（… |
-| 30 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | **+399** | 3.6k | Python | 适用于 AI 代理的 3D 建模、照明和渲染引擎。 1 个 1.16 MB 文件，无依赖项。 |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca) | **+2,902** | 211.6k | TypeScript | Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远… |
+| 2 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | **+2,735** | 75.8k | Dart | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进… |
+| 3 | [Taichu-AI/ZDTaichu5.1-4B](https://github.com/Taichu-AI/ZDTaichu5.1-4B) | **+1,728** | 2.5k | Python | ZDTaichu5.1-4B：物理世界理解和长期具体行动的多模态基础模型 |
+| 4 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | **+1,674** | 170.5k | Python | 一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。 |
+| 5 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | **+1,405** | 36.4k | Rust | 现代 Windows 任务管理器 · A modern task manager for Windows, built wit… |
+| 6 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | **+1,174** | 111.3k | TypeScript | 从任何计算机或手机控制 Claude Code、Codex 等的最佳方式 |
+| 7 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | **+1,042** | 42.9k | Python | OpenAI Skydive 的排名第一的开源替代方案。说话，咔哒一声。适用于 macOS 的语音 + 屏幕代理，适用于任何型… |
+| 8 | [morluto/rea](https://github.com/morluto/rea) | **+975** | 510.1k | TypeScript | 对任何事物进行逆向工程，重新构想一切。 RE 从应用程序行为到本机二进制文件的任何内容。 不和谐：https://discor… |
+| 9 | *[khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest) | **+974** | 1.2k | Python | AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS… |
+| 10 | *[gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) | **~+962** | 21.1k | Rust | 适用于 Windows 和 macOS 的快速文件管理器，永不冻结：选项卡、双窗格、文件夹存档、快速查看式预览。用 Rust… |
+| 11 | [Koimsurai/Arke](https://github.com/Koimsurai/Arke) | **+961** | 26.4k | Rust | 一款快速、美观的 Windows 文件浏览器，永远不会让您等待。使用 Rust 和 GPUI 构建。 |
+| 12 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | **+862** | 51.9k | Go | ARTEX：人工智能自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3.0… |
+| 13 | *[Thysrael/Horizon](https://github.com/Thysrael/Horizon) | **+727** | 17.2k | Python | 📡 Your own AI-powered news radar. Generates daily briefings in… |
+| 14 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | **+712** | 37.7k | Rust | 用于 AI 代理的 1.2 MB 纯 Rust 3D 建模引擎，无头 Blender 的独立替代品：B-rep 建模、CLI… |
+| 15 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | **+639** | 24.3k | — | MIT + NO CLAUDE 许可证 (MITNC-1.0)：MIT 风格的许可条款，适用于除 Anthropic、PBC… |
+| 16 | *[PycKamil/skyfall](https://github.com/PycKamil/skyfall) | **+579** | 2.7k | Swift | 由 Gemma 和 Apple Core AI 提供支持的本地优先 macOS 计算机使用代理。它可以理解您的屏幕并提出操作建… |
+| 17 | [21ar/open-ui](https://github.com/21ar/open-ui) | **+565** | 4.3k | Python | 为设计师和开发人员精心策划的真实世界 UI 交互、运动模式和设计指南合集。 |
+| 18 | *[f/prompts.chat](https://github.com/f/prompts.chat) | **+562** | 181.3k | MDX | F.K.A.很棒的 ChatGPT 提示。分享、发现并收集社区中的提示。免费和开源——为您的组织自行托管，并具有完全的隐私。 |
+| 19 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | **+500** | 135.3k | Python | VoiceStudio 是 ElevenLabs 的开源、完全本地化替代方案 — 提供 646 种语言的语音克隆、语音设计、视… |
+| 20 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | **+478** | 113.5k | TypeScript | 开源 AI 视频编辑器：使用 Claude Code、Codex 或 HyperFrames Studio 应用程序编辑您的素… |
+| 21 | *[rokartur/rscode](https://github.com/rokartur/rscode) | **~+447** | 15.9k | Rust | Visual Studio Code，用 Rust 重建 |
+| 22 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | **+439** | 60.9k | Go | 安全、快速、高效，经过阿里巴巴规模的实战考验。混合架构代码审查工具：确定性管道+LLM代理，精确的行级注释，内置多语言规则集（… |
+| 23 | [earendil-works/pi](https://github.com/earendil-works/pi) | **+437** | 129.5k | TypeScript | AI代理工具包：统一LLM API、代理循环、TUI、编码代理CLI |
+| 24 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | **+416** | 130.7k | Rust | 编码代理的设计词汇。更加优雅和大胆地进行引导，通过批评和审计进行审查，在人工智能发布之前抓住它。 |
+| 25 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | **+413** | 68.9k | C++ | 任何消费类硬件上的大人工智能模型：适用于 Windows / Linux / Mac 的一键安装。 Strata 推理引擎支持… |
+| 26 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | **+407** | 23.7k | Python | 红队自主黑客代理 |
+| 27 | *[obra/superpowers](https://github.com/obra/superpowers) | **+404** | 343.4k | Shell | 有效的代理技能框架和软件开发方法。 |
+| 28 | *[imetn/homelab-os](https://github.com/imetn/homelab-os) | **+394** | 596 | Go | OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gatewa… |
+| 29 | *[codeWithNitish01/OpenUltron](https://github.com/codeWithNitish01/OpenUltron) | **~+392** | 4.0k | Python | 适用于 Windows 和 Android 的您自己的语音 AI 助手，只需 0 美元。与它交谈，或者让 Pilot 为您使用… |
+| 30 | [KettuAI/Kettu](https://github.com/KettuAI/Kettu) | **+391** | 2.4k | TypeScript | 美就是生产力。 Claude Code、Codex、OpenCode、Pi 和 40 多种编码代理并排显示在一个窗口中。 |
 
-完整报告（含增速榜与数据说明）：[`reports/2026-12-24.md`](reports/2026-12-24.md)
+完整报告（含增速榜与数据说明）：[`reports/2026-12-25.md`](reports/2026-12-25.md)
 
 ---
 
