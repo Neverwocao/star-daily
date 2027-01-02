@@ -4,42 +4,42 @@
 与上一次快照对比算出日增 star，输出 Top 30 榜单并自动提交回本仓库。
 榜单里的仓库简介统一翻译成中文，不用再对着英文猜。
 
-## 最新一期 · 2027-01-01
+## 最新一期 · 2027-01-02
 
 | # | 仓库 | 今日 | 总星 | 语言 | 简介 |
 |---:|------|-----:|-----:|------|------|
-| 1 | [anomalyco/blood](https://github.com/anomalyco/blood) | **+3,434** | 33.1k | C | 一种用于构建任何东西的快速语言。 |
-| 2 | [stablyai/orca](https://github.com/stablyai/orca) | **+1,906** | 228.7k | TypeScript | Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远… |
-| 3 | *[0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | **~+1,670** | 16.2k | Python | 代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。 |
-| 4 | *[DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | **+1,619** | 4.2k | Python | 像素艺术，解决了。具有动态照明。适用于任何游戏引擎的 AI 代理技能和 Python 工具包，具有 Godot 中的实时 3D… |
-| 5 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | **+1,311** | 87.7k | Dart | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进… |
-| 6 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | **+1,123** | 46.8k | Rust | 现代 Windows 任务管理器 · A modern task manager for Windows, built wit… |
-| 7 | *[mino-minomushi/NatuPy](https://github.com/mino-minomushi/NatuPy) | **+1,072** | 1.8k | Python | 自然乳房运动的科学。 Python 中的自然乳房运动物理学 |
-| 8 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | **+1,061** | 61.2k | Go | ARTEX：人工智能自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3.0… |
-| 9 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | **+1,023** | 119.7k | TypeScript | 从任何计算机或手机控制 Claude Code、Codex 等的最佳方式 |
-| 10 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | **+1,013** | 4.6k | C++ | 无需虚拟机即可在 Android 上运行 Windows 程序：原生 ARM64、x64 和带有 Windows 自己的转换器… |
-| 11 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | **+991** | 9.8k | TypeScript | 渲染任何引擎：告诉你的人工智能要做什么。 TypeScript 中的视频、动态图形、3D 和游戏，以及 Solid 和 Thr… |
-| 12 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | **+941** | 33.4k | Python | 红队自主黑客代理 |
-| 13 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | **+930** | 227.6k | TypeScript | Firecrawl 是让您的座席变得更聪明的知识基础设施。它将您的代理连接到网络以及我们的图书馆 Alexandria。 |
-| 14 | [Koimsurai/Arke](https://github.com/Koimsurai/Arke) | **+879** | 34.0k | Rust | 一款快速、美观的 Windows 文件浏览器，永远不会让您等待。使用 Rust 和 GPUI 构建。 |
-| 15 | [cursor/plugins](https://github.com/cursor/plugins) | **+860** | 34.0k | TypeScript | 光标插件规范和官方插件 |
-| 16 | *[HuhDept/WinRust](https://github.com/HuhDept/WinRust) | **~+806** | 22.0k | Rust | Rust 中的 Windows shell 替换：任务栏、文件管理器、NTFS 搜索、任务管理器、磁盘清理器。一个安装程序 e… |
-| 17 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | **+772** | 90.8k | Python | 将 PDF 和 Office 文档等复杂文档转换为适合您的 Agentic 工作流程的 LLM 就绪 Markdown/JSO… |
-| 18 | *[anomalyco/bleed](https://github.com/anomalyco/bleed) | **+772** | 1.2k | — | 浏览器中的设计工具。为人员和代理在一张画布上进行布局、照片编辑、实时着色器和代码。免费，无需帐户。 |
-| 19 | *[github/gitignore](https://github.com/github/gitignore) | **+755** | 177.7k | — | 有用的 .gitignore 模板集合 |
-| 20 | *[hindsightai/hindsight](https://github.com/hindsightai/hindsight) | **+740** | 78.0k | Python | 事后诸葛亮：智能体的学习记忆 |
-| 21 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | **+731** | 4.6k | Rust | 50 MB RAM 中的完整 Android 模拟器。在 Windows、Linux 和浏览器中在一个进程中运行 Androi… |
-| 22 | [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) | **+724** | 28.5k | Rust | 适用于 Windows 和 macOS 的快速文件管理器，永不冻结：选项卡、双窗格、文件夹存档、快速查看式预览。用 Rust… |
-| 23 | [tiann/iDroid](https://github.com/tiann/iDroid) | **+703** | 25.1k | C++ | 在 Android 上以普通应用程序本地运行未经修改的 iOS。还有 iPadOS、macOS、watchOS 和 tvOS。… |
-| 24 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | **+701** | 8.6k | C | 用 Blood 编写的代码优先电影工作室 |
-| 25 | *[colombo-77/Trapman](https://github.com/colombo-77/Trapman) | **+571** | 1.5k | JavaScript | AI攻击代理的无尽蜜罐迷宫 |
-| 26 | *[soxoj/maigret](https://github.com/soxoj/maigret) | **+564** | 43.1k | Python | 🕵️‍♂️ 从 30K 个网站按用户名收集某人的档案 |
-| 27 | [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | **+540** | 3.4k | Kotlin | HarmonyOS作为arm64 Android手机上的普通应用程序：无需VM，无需root |
-| 28 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | **+539** | 134.8k | Rust | 编码代理的设计词汇。更加优雅和大胆地进行引导，通过批评和审计进行审查，在人工智能发布之前抓住它。 |
-| 29 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | **+527** | 117.7k | TypeScript | 开源 AI 视频编辑器：使用 Claude Code、Codex 或 HyperFrames Studio 应用程序编辑您的素… |
-| 30 | *[farrashaykar/not-just-x](https://github.com/farrashaykar/not-just-x) | **+514** | 1.2k | JavaScript | 适用于每种媒体的防倾斜和人性化技能：英语和印度尼西亚语，以及测试版普通话、日语、韩语和法语。检测机器形成的习惯，保留事实和声音… |
+| 1 | [anomalyco/blood](https://github.com/anomalyco/blood) | **+3,219** | 36.3k | C | 一种用于构建任何东西的快速语言。 |
+| 2 | *[dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) | **~+2,876** | 16.4k | HTML | 轻量级语音识别库和量化 INT4 模型集合，以极小的下载大小（每个模型约 30–38 MiB）为每种设备（移动设备、桌面设备和… |
+| 3 | *[odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) | **+1,737** | 98.9k | Python | 自托管人工智能工作区。 |
+| 4 | [stablyai/orca](https://github.com/stablyai/orca) | **+1,629** | 230.3k | TypeScript | Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远… |
+| 5 | *[physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | **~+1,553** | 10.0k | Rust | 适用于 Windows Linux Hackintosh 和所有 EFI 可启动系统 (Rust) 的 UEFI 预驱动程序… |
+| 6 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | **+1,377** | 89.1k | Dart | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进… |
+| 7 | [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | **+1,237** | 5.5k | Python | 像素艺术，解决了。具有动态照明。适用于任何游戏引擎的 AI 代理技能和 Python 工具包，具有 Godot 中的实时 3D… |
+| 8 | *[fursonek/smooth](https://github.com/fursonek/smooth) | **~+1,128** | 15.7k | Rust | 用于 Windows 11 的栏、主面板、开始和窗口切换器，用 Rust 编写 |
+| 9 | [colombo-77/Trapman](https://github.com/colombo-77/Trapman) | **+1,116** | 2.6k | JavaScript | AI攻击代理的无尽蜜罐迷宫 |
+| 10 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | **+1,096** | 34.5k | Python | 红队自主黑客代理 |
+| 11 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | **+1,058** | 79.1k | Python | 事后诸葛亮：智能体的学习记忆 |
+| 12 | *[iagoesteevezz/toysRust](https://github.com/iagoesteevezz/toysRust) | **+1,035** | 1.3k | Rust | Microsoft PowerToys 的轻量级、直接替代品，用 Rust 编写：一个小进程中的 42 个 Windows 实… |
+| 13 | *[yasirnoori/unslop-dashboard](https://github.com/yasirnoori/unslop-dashboard) | **+1,024** | 1.4k | CSS | 克劳德的一项技能，可以将振动编码的仪表板变成看起来经过设计的仪表板。 |
+| 14 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | **+1,008** | 228.6k | TypeScript | Firecrawl 是让您的座席变得更聪明的知识基础设施。它将您的代理连接到网络以及我们的图书馆 Alexandria。 |
+| 15 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | **+1,006** | 5.6k | Rust | 50 MB RAM 中的完整 Android 模拟器。在 Windows、Linux 和浏览器中在一个进程中运行 Androi… |
+| 16 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | **+998** | 120.7k | TypeScript | 从任何计算机或手机控制 Claude Code、Codex 等的最佳方式 |
+| 17 | *[anomalyco/bleed](https://github.com/anomalyco/bleed) | **+991** | 2.2k | — | 浏览器中的设计工具。为人员和代理在一张画布上进行布局、照片编辑、实时着色器和代码。免费，无需帐户。 |
+| 18 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | **+960** | 47.8k | Rust | 现代 Windows 任务管理器 · A modern task manager for Windows, built wit… |
+| 19 | [mino-minomushi/NatuPy](https://github.com/mino-minomushi/NatuPy) | **+923** | 2.7k | Python | 自然乳房运动的科学。 Python 中的自然乳房运动物理学 |
+| 20 | *[Accio-org/SkyCUA](https://github.com/Accio-org/SkyCUA) | **+923** | 1.2k | Python | ⚡ SkyCUA \|实时计算机使用——快速行动，需要时思考。 |
+| 21 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | **+856** | 5.4k | C++ | 无需虚拟机即可在 Android 上运行 Windows 程序：原生 ARM64、x64 和带有 Windows 自己的转换器… |
+| 22 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | **+853** | 62.0k | Go | 自托管自主渗透测试平台，具有可重放的证明包、确定性 Go 验证器和隔离沙箱。 |
+| 23 | [soxoj/maigret](https://github.com/soxoj/maigret) | **+814** | 43.9k | Python | 🕵️‍♂️ 从 30K 个网站按用户名收集某人的档案 |
+| 24 | *[storytold/craft-anything](https://github.com/storytold/craft-anything) | **+769** | 58.7k | Rust | 制作任何东西：了解任何软件的工作原理，并制作自己的软件。 |
+| 25 | *[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | **~+696** | 178.1k | Python | 一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。 |
+| 26 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | **+684** | 9.3k | C | 用 Blood 编写的代码优先电影工作室 |
+| 27 | [tiann/iDroid](https://github.com/tiann/iDroid) | **+674** | 25.7k | C++ | 在 Android 上以普通应用程序本地运行未经修改的 iOS。还有 iPadOS、macOS、watchOS 和 tvOS。… |
+| 28 | [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) | **+658** | 29.1k | Rust | 适用于 Windows 和 macOS 的快速文件管理器，永不冻结：选项卡、双窗格、文件夹存档、快速查看式预览。用 Rust… |
+| 29 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | **+650** | 16.8k | Python | 制作 2D 游戏资产的代理技能：像素艺术角色、精灵表、角色动画、图块地图、效果以及您可以在浏览器中玩的整个游戏。用于 Clau… |
+| 30 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | **+629** | 118.4k | TypeScript | 开源 AI 视频编辑器：使用 Claude Code、Codex 或 HyperFrames Studio 应用程序编辑您的素… |
 
-完整报告（含增速榜与数据说明）：[`reports/2027-01-01.md`](reports/2027-01-01.md)
+完整报告（含增速榜与数据说明）：[`reports/2027-01-02.md`](reports/2027-01-02.md)
 
 ---
 
